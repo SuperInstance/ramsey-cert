@@ -1,0 +1,20 @@
+[package]
+name = "ramsey-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Deterministic, dependency-free re-verifier for small Ramsey numbers: canonical witness parsing, exhaustive clique-free checks with journals, FNV-1a-128 fingerprints. Verification, not discovery."
+license = "MIT OR Apache-2.0"
+publish = true
+readme = "README.md"
+repository = "https://github.com/SuperInstance/ramsey-cert"
+homepage = "https://crates.io/crates/ramsey-cert"
+documentation = "https://docs.rs/ramsey-cert"
+keywords = ["ramsey", "graph-verification", "witness", "certificate", "combinatorics"]
+categories = ["mathematics"]
+
+[dependencies]
+# House law: zero third-party dependencies. None, forever.
+
+[profile.test]
+opt-level = 2
